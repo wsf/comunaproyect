@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_comunaww_invoice_revenue_report_user,comunaww.invoice.revenue.report user,model_comunaww_invoice_revenue_report,base.group_user,1,0,0,0
+access_comunaww_revenue_report_user,comunaww.revenue.report user,model_comunaww_revenue_report,base.group_user,1,0,0,0
